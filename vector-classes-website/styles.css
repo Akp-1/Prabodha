@@ -51,10 +51,10 @@ h1, h2, h3, h4, p { margin: 0; }
     overflow: hidden;
     color: #fff;
     border-radius: 10px;
-    /* Drop a photo named hero.jpg next to this file to replace the gradient scene */
+    /* Hero background photo with dark scrim for white text legibility */
     background:
-        linear-gradient(180deg, rgba(8, 18, 28, 0.45) 0%, rgba(8, 18, 28, 0) 32%, rgba(6, 16, 12, 0.6) 100%),
-        url("hero.jpg") center / cover no-repeat,
+        linear-gradient(180deg, rgba(8, 18, 28, 0.62) 0%, rgba(8, 18, 28, 0.38) 42%, rgba(6, 16, 12, 0.78) 100%),
+        url("hero.png") center / cover no-repeat,
         radial-gradient(ellipse at 72% 30%, rgba(255, 214, 180, 0.75), transparent 45%),
         linear-gradient(180deg, #5d7ea8 0%, #b9a3a8 36%, #7f9189 58%, #2f5238 78%, #1c3524 100%);
 }
